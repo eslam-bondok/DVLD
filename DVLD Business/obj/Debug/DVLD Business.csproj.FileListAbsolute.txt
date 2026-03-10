@@ -1,0 +1,27 @@
+D:\The RoadMap\19 - Full Real Project\DVLD Project\DVLD Business\bin\Debug\DVLD Business.dll
+D:\The RoadMap\19 - Full Real Project\DVLD Project\DVLD Business\bin\Debug\DVLD Business.pdb
+D:\The RoadMap\19 - Full Real Project\DVLD Project\DVLD Business\bin\Debug\DVLD Data Access.dll
+D:\The RoadMap\19 - Full Real Project\DVLD Project\DVLD Business\bin\Debug\DVLD Data Access.pdb
+D:\The RoadMap\19 - Full Real Project\DVLD Project\DVLD Business\obj\Debug\DVLD Business.csproj.AssemblyReference.cache
+D:\The RoadMap\19 - Full Real Project\DVLD Project\DVLD Business\obj\Debug\DVLD Business.csproj.CoreCompileInputs.cache
+D:\The RoadMap\19 - Full Real Project\DVLD Project\DVLD Business\obj\Debug\DVLD Business.csproj.CopyComplete
+D:\The RoadMap\19 - Full Real Project\DVLD Project\DVLD Business\obj\Debug\DVLD Business.dll
+D:\The RoadMap\19 - Full Real Project\DVLD Project\DVLD Business\obj\Debug\DVLD Business.pdb
+E:\The RoadMap\19 - Full Real Project\DVLD Project\DVLD Business\bin\Debug\DVLD Business.dll
+E:\The RoadMap\19 - Full Real Project\DVLD Project\DVLD Business\bin\Debug\DVLD Business.pdb
+E:\The RoadMap\19 - Full Real Project\DVLD Project\DVLD Business\bin\Debug\DVLD Data Access.dll
+E:\The RoadMap\19 - Full Real Project\DVLD Project\DVLD Business\bin\Debug\DVLD Data Access.pdb
+E:\The RoadMap\19 - Full Real Project\DVLD Project\DVLD Business\obj\Debug\DVLD Business.csproj.AssemblyReference.cache
+E:\The RoadMap\19 - Full Real Project\DVLD Project\DVLD Business\obj\Debug\DVLD Business.csproj.CoreCompileInputs.cache
+E:\The RoadMap\19 - Full Real Project\DVLD Project\DVLD Business\obj\Debug\DVLD Business.csproj.CopyComplete
+E:\The RoadMap\19 - Full Real Project\DVLD Project\DVLD Business\obj\Debug\DVLD Business.dll
+E:\The RoadMap\19 - Full Real Project\DVLD Project\DVLD Business\obj\Debug\DVLD Business.pdb
+E:\The RoadMap\19 - Full Real Project\DVLD Project (My Solution)\DVLD Business\bin\Debug\DVLD Business.dll
+E:\The RoadMap\19 - Full Real Project\DVLD Project (My Solution)\DVLD Business\bin\Debug\DVLD Business.pdb
+E:\The RoadMap\19 - Full Real Project\DVLD Project (My Solution)\DVLD Business\bin\Debug\DVLD Data Access.dll
+E:\The RoadMap\19 - Full Real Project\DVLD Project (My Solution)\DVLD Business\bin\Debug\DVLD Data Access.pdb
+E:\The RoadMap\19 - Full Real Project\DVLD Project (My Solution)\DVLD Business\obj\Debug\DVLD Business.csproj.AssemblyReference.cache
+E:\The RoadMap\19 - Full Real Project\DVLD Project (My Solution)\DVLD Business\obj\Debug\DVLD Business.csproj.CoreCompileInputs.cache
+E:\The RoadMap\19 - Full Real Project\DVLD Project (My Solution)\DVLD Business\obj\Debug\DVLD Business.csproj.CopyComplete
+E:\The RoadMap\19 - Full Real Project\DVLD Project (My Solution)\DVLD Business\obj\Debug\DVLD Business.dll
+E:\The RoadMap\19 - Full Real Project\DVLD Project (My Solution)\DVLD Business\obj\Debug\DVLD Business.pdb

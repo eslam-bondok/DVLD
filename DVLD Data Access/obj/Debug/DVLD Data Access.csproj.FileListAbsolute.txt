@@ -1,0 +1,18 @@
+D:\The RoadMap\19 - Full Real Project\DVLD Project\DVLD Data Access\bin\Debug\DVLD Data Access.dll
+D:\The RoadMap\19 - Full Real Project\DVLD Project\DVLD Data Access\bin\Debug\DVLD Data Access.pdb
+D:\The RoadMap\19 - Full Real Project\DVLD Project\DVLD Data Access\obj\Debug\DVLD Data Access.csproj.CoreCompileInputs.cache
+D:\The RoadMap\19 - Full Real Project\DVLD Project\DVLD Data Access\obj\Debug\DVLD Data Access.dll
+D:\The RoadMap\19 - Full Real Project\DVLD Project\DVLD Data Access\obj\Debug\DVLD Data Access.pdb
+D:\The RoadMap\19 - Full Real Project\DVLD Project\DVLD Data Access\obj\Debug\DVLD Data Access.csproj.AssemblyReference.cache
+E:\The RoadMap\19 - Full Real Project\DVLD Project\DVLD Data Access\bin\Debug\DVLD Data Access.dll
+E:\The RoadMap\19 - Full Real Project\DVLD Project\DVLD Data Access\bin\Debug\DVLD Data Access.pdb
+E:\The RoadMap\19 - Full Real Project\DVLD Project\DVLD Data Access\obj\Debug\DVLD Data Access.csproj.CoreCompileInputs.cache
+E:\The RoadMap\19 - Full Real Project\DVLD Project\DVLD Data Access\obj\Debug\DVLD Data Access.dll
+E:\The RoadMap\19 - Full Real Project\DVLD Project\DVLD Data Access\obj\Debug\DVLD Data Access.pdb
+E:\The RoadMap\19 - Full Real Project\DVLD Project\DVLD Data Access\obj\Debug\DVLD Data Access.csproj.AssemblyReference.cache
+E:\The RoadMap\19 - Full Real Project\DVLD Project (My Solution)\DVLD Data Access\bin\Debug\DVLD Data Access.dll
+E:\The RoadMap\19 - Full Real Project\DVLD Project (My Solution)\DVLD Data Access\bin\Debug\DVLD Data Access.pdb
+E:\The RoadMap\19 - Full Real Project\DVLD Project (My Solution)\DVLD Data Access\obj\Debug\DVLD Data Access.csproj.CoreCompileInputs.cache
+E:\The RoadMap\19 - Full Real Project\DVLD Project (My Solution)\DVLD Data Access\obj\Debug\DVLD Data Access.dll
+E:\The RoadMap\19 - Full Real Project\DVLD Project (My Solution)\DVLD Data Access\obj\Debug\DVLD Data Access.pdb
+E:\The RoadMap\19 - Full Real Project\DVLD Project (My Solution)\DVLD Data Access\obj\Debug\DVLD Data Access.csproj.AssemblyReference.cache
